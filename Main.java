@@ -8,8 +8,9 @@ public class Main {
             service.deposit(ganeshAcc, 1500.0);
             service.transfer(ganeshAcc, savingsAcc, 2000.0);
             double interest = InterestCalculator.calculateAnnualInterest(savingsAcc.getBalance(), 4.5);
-            System.out.println("Main Balance: $" + ganeshAcc.getBalance());
-            System.out.println("Savings Balance: $" + savingsAcc.getBalance() + " | Annual Interest: $" + interest);
+            ganeshAcc.printSummary();
+            savingsAcc.printSummary();
+            System.out.println("Annual Interest on Savings: $" + interest);
         } catch (InsufficientFundsException e) {
             System.out.println("Transaction Failed: " + e.getMessage());
         }

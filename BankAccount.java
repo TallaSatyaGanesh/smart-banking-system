@@ -13,4 +13,8 @@ public class BankAccount {
     public String getHolderName() { return holderName; }
     public double getBalance() { return balance; }
     public void setBalance(double balance) { this.balance = balance; }
+
+    public void printSummary() {
+        System.out.println("Account [" + accountNumber + "] - Holder: " + holderName + " | Balance: $" + balance);
+    }
 }
