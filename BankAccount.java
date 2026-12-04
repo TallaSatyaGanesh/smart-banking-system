@@ -18,3 +18,5 @@ public class BankAccount {
         System.out.println("Account [" + accountNumber + "] - Holder: " + holderName + " | Balance: $" + balance);
     }
 }
+
+// Getter helper ready for main
